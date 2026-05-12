@@ -1,0 +1,16 @@
+{
+  "name": "feishu-hermes",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @hermes/signals && npm run build -w @hermes/ingestors && npm run build -w @hermes/agents && npm run build -w feishu-bridge",
+    "dev": "npm run dev -w feishu-bridge",
+    "start": "npm run start -w feishu-bridge"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
